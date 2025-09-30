@@ -1,0 +1,373 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Mulish", sans-serif;
+}
+/* Header-menu start */
+.header-container{
+    width: 85%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    background-color: #fff;
+    margin-top: 40px;
+}
+.header-container .header-img{
+   width: 50%;
+   display: flex;
+   
+}
+.header-img img{
+    width: auto;
+    height: 60px;
+    margin-top: 20px;
+}
+.header-img h3{
+    
+    font-size: 30px;
+    margin: 30px 50px;
+
+}
+.header-img span{
+    color: #FF5400;
+}
+.header-menu ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 2.75rem;
+    margin: 30px 0;
+}
+.header-menu ul li a{
+    text-decoration: none;
+    color: rgb(66, 66, 71);
+    font-weight: 400px;
+    font-size: 1.125rem;
+}
+.header-menu .menu-clr{
+    color: #FF5400;
+}
+/* Header-menu end */
+
+/* Banner-section start */
+.banner{
+    background-image:linear-gradient(180.00deg, rgba(19, 19, 24, 0.8),rgba(19, 19, 24, 0) 100%), url(../Images/banner-bg.png);
+    width: 85%;
+    margin: 0 auto;
+    background-image: url(images/banner-bg\ \(1\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.banner-container{
+    text-align: center;
+}
+.banner-container .travel-head{
+    font-weight: 800;
+    font-size: 4rem;
+    color: white;
+    margin-top: 5rem;
+}
+.banner-container .travel-pera{
+    font-weight: 400;
+    font-size: 1rem;
+    color: #FFFFFF;
+    max-width: 676px;
+    margin: 0 auto;
+    margin-bottom: 8rem;
+}
+.banner-input-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+.middle-section{
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px  auto;
+    
+}
+.middle-right{
+    width: 50%;
+}
+.middle-right .top-pera{
+    margin: 30px 0;
+}
+.middle-right ul{
+    margin-bottom: 20px;
+    
+}
+.middle-section ul li{
+   margin: 20px 0;
+}
+.middle-section button{
+    margin: 30px 0;
+    padding: 20px 25px;
+    background-color: skyblue;
+    color: black;
+    border-radius: 10px;
+    border: none;
+    transition: 0.5s;
+}
+.middle-section button:hover{
+    background-color: palevioletred;
+}
+.middle-left img{
+    margin-left: 50px;
+}
+/* Destination part start */
+.destination-head{
+    
+    margin: 40px auto;
+}
+.heading{
+    text-align: center;
+}
+.pera{
+    text-align: center;
+    margin: 20px auto;
+    width: 41%;
+}
+.destination-container{
+    
+}
+.first-img-line{
+    display: flex;
+    width: 85%;
+    margin: 0 auto;
+    gap: 1.9rem;
+    position: relative;
+}
+
+.second-line-img{
+    display: flex;
+    width: 85%;
+    margin: 0 auto;
+    margin-top: 30px;
+    gap: 1.9rem;
+}
+
+
+.third-line-img{
+    display: flex;
+    align-items: center;
+    width: 85%;
+    margin: 0 auto;
+    gap: 1.9rem;
+    margin-top: 30px;
+}
+/* Choose us container */
+.choose-us{
+    text-align: center;
+    margin-top:  30px;
+}
+.choose-us h3{
+    font-size: 40px;
+    font-weight: 500;
+}
+.choose-us p{
+    width: 50%;
+    font-size: 20px;
+    margin: 40px auto;
+    color: #7a7777;
+}
+/* choose us part start */
+
+.choose-card-container{
+   display: grid;
+   grid-template-columns: repeat(12, 1fr);
+   align-items: center;
+   justify-content: center;
+   gap: 1.5rem;
+   width: 80%;
+   margin: 0 auto;
+}
+.choose-card-container .choose-card{
+    padding: 2rem;
+    text-align: left;
+    border-radius: .5rem;
+}
+.choose-card-container .container1{
+    grid-column: span 6;
+    background-color: rgba(251, 181, 99, 0.05);
+}
+
+.choose-card-container .container2{
+    grid-column: span 6;
+    background-color: rgba(41, 206, 246, 0.05);
+}
+.choose-card-container .container3{
+    grid-column:  4/10 ;
+    background-color: rgba(233, 68, 68, 0.05);
+}
+.choose-card img{
+    margin-bottom: 2rem;
+}
+.section-subtitle{
+    margin-bottom: 2rem;
+    font-size: 40px;
+}
+/* Discount-section start */
+.discount-container{
+    text-align: center;
+    margin-top: 50px;
+}
+.discount-container h1{
+    font-size: 50px;
+    font-weight: 500;
+}
+.discount-container p{
+    font-size: 18px;
+    width: 50%;
+    margin: 20px auto;
+    color: #555353;
+}
+/* Deals section */
+.deals-container{
+    background-image: url(images/);
+}
+/* Simple-perfact section start */
+.simple-section-container{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin: 50px auto;
+    gap: 40px;
+}
+.simple-section-left{
+    width: 50%;
+}
+.simple-section-left ul{
+    margin-top: 20px;
+}
+.simple-section-left li{
+    margin-bottom: 1rem;
+    list-style: inside;
+    text-indent: -20px;
+    margin-left: 20px;
+    font-weight: 700
+}
+.simple-section-right{
+    width: 50%;
+}
+.simple-section-right iframe{
+    width: 100%;
+    height: 360px;
+    border-radius: 10px;
+}
+.simple-section-left p{
+    margin-top:30px ;
+    color: #78787B;
+}
+.simple-section-left button{
+    padding: 20px 35px;
+    border: none;
+    background-color: #FF5400;
+    color: wheat;
+    border-radius: 10px;
+    font-size: 20px;
+}
+/* News latter section */
+.news-latter{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 85%;
+    margin: 20px auto;
+    gap: 20px;
+    
+}
+.news-latter-left{
+    padding: 2.5rem;
+    border: 1px solid #FF5400 ;
+    border-radius: .5rem;
+    
+}
+.news-latter-right img{
+    height: 422px;
+    width: 100%;
+}
+.subscribe input{
+    width: 100%;
+    margin-bottom: 18px;
+    border: none;
+    outline: none;
+    height: 3.125rem;
+    border-radius: 8px;
+    padding: 1rem;
+    font-size: 1rem;
+    background-color: gainsboro;
+}
+.subscribe button{
+    background-color: hwb(20 0% 0%);
+    color: #fff;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 15px 0;
+}
+.news-latter-left p{
+    margin-top: 20px;
+}
+.subscribe{
+    margin-top: 45px;
+}
+.news-latter-right{
+    position: relative;
+}
+.discount-card{
+position: absolute;
+right: 3%;
+top: 60%;
+transform: rotate(-20deg);
+background-color: hwb(20 0% 0%);
+border-radius: 8px;
+text-align: center;
+color: #fff;
+padding: 20px 10px;
+
+}
+.discount-card p{
+    font-size: 30px;
+}
+.discount-card h3{
+    font-size: 20px;
+    margin-top: 10px;
+}
+.footer{
+    height: 500px;
+    background-color: rgba(19, 19, 24, 0.05);
+}   
+.footer-logo{
+    display: flex;
+    justify-content: center;
+    margin: 30px auto;
+    gap: 15px;
+   
+    
+}
+.footer-logo img{
+    font-size: 30px;
+}
+.footer-logo h3{
+    font-size: 30px;
+}
+.footer-logo p{
+    text-align: center;
+    width: 50%;
+    margin: 0 auto;
+}
